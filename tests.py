@@ -16,6 +16,10 @@ class TestCase(unittest.TestCase):
         input = 'B98--ahtb'
         self.assertTrue(check_pwd(input))
 
+    def test4(self):
+        input = 'abcd_1234_ABCD+OOOOOO'
+        self.assertFalse(check_pwd(input))
+
 
 if __name__ == "__main__":
     unittest.main()
