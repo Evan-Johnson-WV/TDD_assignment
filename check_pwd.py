@@ -1,4 +1,10 @@
+import re
+
+
 def check_pwd(pwd):
     if len(pwd) > 7 and len(pwd) < 21:
+        a = re.compile('[a-z]')
+        if a.search(pwd) is None:
+            return False
         return True
     return False
