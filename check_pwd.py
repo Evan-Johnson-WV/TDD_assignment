@@ -9,5 +9,8 @@ def check_pwd(pwd):
         b = re.compile('[A-Z]')
         if b.search(pwd) is None:
             return False
+        c = re.compile('[0-9]')
+        if c.search(pwd) is None:
+            return False
         return True
     return False
