@@ -20,6 +20,10 @@ class TestCase(unittest.TestCase):
         input = 'abcd_1234_ABCD+OOOOOO'
         self.assertFalse(check_pwd(input))
 
+    def test5(self):
+        input = 'ABCDE_12345'
+        self.assertFalse(check_pwd(input))
+
 
 if __name__ == "__main__":
     unittest.main()
