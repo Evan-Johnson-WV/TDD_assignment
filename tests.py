@@ -9,8 +9,12 @@ class TestCase(unittest.TestCase):
         self.assertFalse(check_pwd(input))
 
     def test2(self):
-        input = 'A2z_000'
-        self.assertFalse(check_pwd(input))
+        input = 'A2z_0000'
+        self.assertTrue(check_pwd(input))
+
+    def test3(self):
+        input = 'B98--ahtb'
+        self.assertTrue(check_pwd(input))
 
 
 if __name__ == "__main__":
